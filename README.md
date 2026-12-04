@@ -1,0 +1,59 @@
+# AirPort-Protocol
+
+Everything we've worked out about administering Apple's AirPort base stations and Time Capsules
+without AirPort Utility: the three admin protocols they use, what each setting means, how to change
+it safely, and which models have been tested.
+
+Apple stopped making AirPorts in 2018 and AirPort Utility has been losing features since. Much of
+this was undocumented; the aim here is to write it down properly so anyone can build tools for these
+units, and so they stay useful.
+
+## What's here
+
+| | |
+|---|---|
+| [docs/PROTOCOL.md](docs/PROTOCOL.md) | How each generation is administered: ACP (802.11n/ac), ACP version 1 (Snow), and the Graphite's SNMP configuration block. Login, message formats, reading and writing safely, the Wi-Fi configuration, timed access, file sharing, logging, SNMP |
+| [docs/MODELS.md](docs/MODELS.md) | Every model with its model number and test status, and which settings each tested model reports |
+| [data/acp-properties.json](data/acp-properties.json) | Property codes with their value types and meanings |
+| [data/acp-values.json](data/acp-values.json) | What the values of key settings mean (security modes, radio modes, network mode, status light, file sharing flags, timed access format, problem codes) |
+| [data/acp-label-only.json](data/acp-label-only.json) | Further codes AirPort Utility names, whose value types haven't been seen yet |
+| [data/graphite-config.json](data/graphite-config.json) | The Graphite's configuration block: OIDs, checksum, and field offsets |
+
+Everything marked **verified** was observed on real hardware. Anything else says where it came from.
+
+## Status
+
+| Family | Tested | Still to do |
+|---|---|---|
+| AirPort Base Station / Extreme | Graphite, Snow, 802.11n Extreme (A1143) | 802.11g Extreme (on order), later 802.11n and 802.11ac Extremes |
+| AirPort Express | 3rd gen (A1392) | 1st gen (802.11g), 2nd gen (A1264, on order) |
+| Time Capsule | 4th gen (A1409) | 1st to 3rd gen, 802.11ac |
+
+Settings still to map include router mode and DHCP, port mappings, PPPoE, the Graphite's access control
+list, and options only older AirPort Utility versions show. See [docs/MODELS.md](docs/MODELS.md) for the
+full table.
+
+## Tools
+
+The working implementation lives in [Indigo-AirPort](https://github.com/durosity/Indigo-AirPort): a
+Python library (`airport_acp`, `airport_legacy`) used by an Indigo home automation plugin, plus the
+development tools used to discover and verify all of this. A standalone cross-platform client is
+planned.
+
+## Contributing
+
+Reports from models not yet tested are especially useful: open an issue with the model number,
+firmware version, and what you tried. Please never include passwords, Wi-Fi keys, serial numbers or
+your network's addresses.
+
+## Credits
+
+The ACP work started from [node-acp](https://github.com/samuelthomas2774/node-acp) by Samuel Elliott
+(MIT), which built on [airpyrt-tools](https://github.com/x56/airpyrt-tools). Graphite and Snow details
+were checked against Jon Sevy's AirPort configurators. Setting names follow the labels AirPort Utility
+uses.
+
+## Licence
+
+Documentation and data: [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
+See `LICENSE`.

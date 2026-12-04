@@ -1,0 +1,427 @@
+{
+ "config_read_oid": "1.3.6.1.4.1.762.2.2.1.1.<1..68>",
+ "config_write_oid": "1.3.6.1.4.1.762.2.3.1.1.<1..68>",
+ "commit_oids": [
+  "1.3.6.1.4.1.762.2.1.2.0",
+  "1.3.6.1.4.1.762.2.1.3.0"
+ ],
+ "block_bytes": 17408,
+ "significant_bytes": 17336,
+ "checksum_offset": 17334,
+ "client_count_oid": "1.3.6.1.4.1.762.2.5.1.0",
+ "client_mac_oid": "1.3.6.1.4.1.762.2.5.2.1.11.<n>",
+ "grid": "a field of R rows x C columns at offset O covers bytes O + r*16 + c",
+ "fields": [
+  {
+   "name": "baseStationName",
+   "offset": 1228,
+   "rows": 1,
+   "cols": 64,
+   "kind": "str",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "contact",
+   "offset": 1164,
+   "rows": 1,
+   "cols": 64,
+   "kind": "str",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "location",
+   "offset": 1292,
+   "rows": 1,
+   "cols": 64,
+   "kind": "str",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "networkName",
+   "offset": 456,
+   "rows": 16,
+   "cols": 2,
+   "kind": "str",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "channel",
+   "offset": 376,
+   "rows": 1,
+   "cols": 1,
+   "kind": "uint",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "closedNetwork",
+   "offset": 360,
+   "rows": 1,
+   "cols": 1,
+   "kind": "flag",
+   "mask": 64,
+   "secret": false
+  },
+  {
+   "name": "encryption",
+   "offset": 344,
+   "rows": 1,
+   "cols": 1,
+   "kind": "flag",
+   "mask": 8,
+   "secret": false
+  },
+  {
+   "name": "denyUnencrypted",
+   "offset": 360,
+   "rows": 1,
+   "cols": 1,
+   "kind": "flag",
+   "mask": 128,
+   "secret": false
+  },
+  {
+   "name": "rtsCts",
+   "offset": 360,
+   "rows": 1,
+   "cols": 1,
+   "kind": "flag",
+   "mask": 32,
+   "secret": false
+  },
+  {
+   "name": "rtsThreshold",
+   "offset": 424,
+   "rows": 1,
+   "cols": 2,
+   "kind": "le",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "distanceRate",
+   "offset": 361,
+   "rows": 1,
+   "cols": 1,
+   "kind": "byte",
+   "mask": 15,
+   "secret": false
+  },
+  {
+   "name": "configuredIP",
+   "offset": 1130,
+   "rows": 1,
+   "cols": 4,
+   "kind": "ip",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "configuredRouter",
+   "offset": 1136,
+   "rows": 1,
+   "cols": 4,
+   "kind": "ip",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "configuredMask",
+   "offset": 1140,
+   "rows": 1,
+   "cols": 4,
+   "kind": "ip",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "dhcpClient",
+   "offset": 279,
+   "rows": 1,
+   "cols": 1,
+   "kind": "flag",
+   "mask": 32,
+   "secret": false
+  },
+  {
+   "name": "dhcpOnEthernet",
+   "offset": 279,
+   "rows": 1,
+   "cols": 1,
+   "kind": "flag",
+   "mask": 64,
+   "secret": false
+  },
+  {
+   "name": "bridging",
+   "offset": 1096,
+   "rows": 1,
+   "cols": 1,
+   "kind": "flag",
+   "mask": 1,
+   "secret": false
+  },
+  {
+   "name": "accessControl",
+   "offset": 1096,
+   "rows": 1,
+   "cols": 1,
+   "kind": "flag",
+   "mask": 128,
+   "secret": false
+  },
+  {
+   "name": "dhcpServer",
+   "offset": 1097,
+   "rows": 1,
+   "cols": 1,
+   "kind": "flag",
+   "mask": 128,
+   "secret": false
+  },
+  {
+   "name": "nat",
+   "offset": 1097,
+   "rows": 1,
+   "cols": 1,
+   "kind": "flag",
+   "mask": 2,
+   "secret": false
+  },
+  {
+   "name": "portMapping",
+   "offset": 1097,
+   "rows": 1,
+   "cols": 1,
+   "kind": "flag",
+   "mask": 4,
+   "secret": false
+  },
+  {
+   "name": "wanInterface",
+   "offset": 1120,
+   "rows": 1,
+   "cols": 1,
+   "kind": "uint",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "syslogHost",
+   "offset": 1144,
+   "rows": 1,
+   "cols": 4,
+   "kind": "ip",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "trapHost",
+   "offset": 1148,
+   "rows": 1,
+   "cols": 4,
+   "kind": "ip",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "dhcpRangeStart",
+   "offset": 3314,
+   "rows": 1,
+   "cols": 4,
+   "kind": "ip",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "dhcpRangeEnd",
+   "offset": 3318,
+   "rows": 1,
+   "cols": 4,
+   "kind": "ip",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "domainName",
+   "offset": 3338,
+   "rows": 1,
+   "cols": 32,
+   "kind": "str",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "portMapCount",
+   "offset": 3426,
+   "rows": 1,
+   "cols": 2,
+   "kind": "le",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "accessControlCount",
+   "offset": 3975,
+   "rows": 1,
+   "cols": 2,
+   "kind": "uint",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "microwaveRobustness",
+   "offset": 344,
+   "rows": 1,
+   "cols": 1,
+   "kind": "flag",
+   "mask": 32,
+   "secret": false
+  },
+  {
+   "name": "wepKeySelector",
+   "offset": 361,
+   "rows": 1,
+   "cols": 1,
+   "kind": "byte",
+   "mask": 240,
+   "secret": false
+  },
+  {
+   "name": "syslogFacility",
+   "offset": 1088,
+   "rows": 1,
+   "cols": 1,
+   "kind": "uint",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "watchdogReboot",
+   "offset": 1122,
+   "rows": 1,
+   "cols": 1,
+   "kind": "flag",
+   "mask": 1,
+   "secret": false
+  },
+  {
+   "name": "defaultTTL",
+   "offset": 1134,
+   "rows": 1,
+   "cols": 2,
+   "kind": "le",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "dhcpLeaseTime",
+   "offset": 3334,
+   "rows": 1,
+   "cols": 4,
+   "kind": "uint",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "primaryDNS",
+   "offset": [
+    3322,
+    3328
+   ],
+   "rows": 1,
+   "cols": 2,
+   "kind": "ip2",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "secondaryDNS",
+   "offset": [
+    3324,
+    3330
+   ],
+   "rows": 1,
+   "cols": 2,
+   "kind": "ip2",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "dhcpClientId",
+   "offset": 1462,
+   "rows": 1,
+   "cols": 32,
+   "kind": "str",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "modemTimeout",
+   "offset": 378,
+   "rows": 1,
+   "cols": 1,
+   "kind": "uint",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "storedChecksum",
+   "offset": 17334,
+   "rows": 1,
+   "cols": 2,
+   "kind": "le",
+   "mask": null,
+   "secret": false
+  },
+  {
+   "name": "readWriteCommunity",
+   "offset": 150,
+   "rows": 1,
+   "cols": 16,
+   "kind": "str",
+   "mask": null,
+   "secret": true
+  },
+  {
+   "name": "readCommunity",
+   "offset": 118,
+   "rows": 1,
+   "cols": 16,
+   "kind": "str",
+   "mask": null,
+   "secret": true
+  },
+  {
+   "name": "trapCommunity",
+   "offset": 86,
+   "rows": 1,
+   "cols": 16,
+   "kind": "str",
+   "mask": null,
+   "secret": true
+  },
+  {
+   "name": "encryptionKey1",
+   "offset": 886,
+   "rows": 1,
+   "cols": 13,
+   "kind": "hex",
+   "mask": null,
+   "secret": true
+  },
+  {
+   "name": "pppoeClientId",
+   "offset": 16083,
+   "rows": 1,
+   "cols": 128,
+   "kind": "str",
+   "mask": null,
+   "secret": true
+  }
+ ]
+}

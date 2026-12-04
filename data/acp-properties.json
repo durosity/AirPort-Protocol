@@ -1,0 +1,1062 @@
+{
+ "6!at": {
+  "type": "ui8",
+  "description": "??",
+  "source": "node-acp"
+ },
+ "6CLa": {
+  "type": "ip6",
+  "description": "LAN IPv6 address",
+  "source": "node-acp"
+ },
+ "6CPa": {
+  "type": "ip6",
+  "description": "LAN IPv6 address",
+  "source": "node-acp"
+ },
+ "6CPl": {
+  "type": "u32",
+  "description": "LAN IPv6 prefix length",
+  "source": "node-acp"
+ },
+ "6CWa": {
+  "type": "ip6",
+  "description": "WAN IPv6 tunnel address",
+  "source": "node-acp"
+ },
+ "6CWg": {
+  "type": "ip6",
+  "description": "WAN IPv6 6to4 address",
+  "source": "node-acp"
+ },
+ "6CWp": {
+  "type": "u32",
+  "description": "WAN IPv6 tunnel prefix length",
+  "source": "node-acp"
+ },
+ "6Lad": {
+  "type": "ip6",
+  "description": "LAN IPv6 address",
+  "source": "node-acp"
+ },
+ "6Lfw": {
+  "type": "boo",
+  "description": "Enable LAN IPv6",
+  "source": "node-acp"
+ },
+ "6Lfx": {
+  "type": "u32",
+  "description": "LAN IPv6 prefix length",
+  "source": "node-acp"
+ },
+ "6NS1": {
+  "type": "ip6",
+  "description": "IPv6 DNS server #1",
+  "source": "node-acp"
+ },
+ "6NS2": {
+  "type": "ip6",
+  "description": "IPv6 DNS server #2",
+  "source": "node-acp"
+ },
+ "6NS3": {
+  "type": "ip6",
+  "description": "IPv6 DNS server #3",
+  "source": "node-acp"
+ },
+ "6NSa": {
+  "type": "ip6",
+  "description": "IPv6 DNS server #1",
+  "source": "node-acp"
+ },
+ "6NSb": {
+  "type": "ip6",
+  "description": "IPv6 DNS server #2",
+  "source": "node-acp"
+ },
+ "6NSc": {
+  "type": "ip6",
+  "description": "IPv6 DNS server #3",
+  "source": "node-acp"
+ },
+ "6PDa": {
+  "type": "ip6",
+  "description": "LAN IPv6 address block",
+  "source": "node-acp"
+ },
+ "6PDl": {
+  "type": "u32",
+  "description": "LAN IPv6 prefix length",
+  "source": "node-acp"
+ },
+ "6Wad": {
+  "type": "ip6",
+  "description": "WAN IPv6 address",
+  "source": "node-acp"
+ },
+ "6Wgw": {
+  "type": "ip6",
+  "description": "WAN IPv6 router address",
+  "source": "node-acp"
+ },
+ "6Wte": {
+  "type": "ip4",
+  "description": "IPv6 tunnel endpoint",
+  "source": "node-acp"
+ },
+ "6aut": {
+  "type": "boo",
+  "description": "IPv6 autoconfiguration",
+  "source": "node-acp"
+ },
+ "6cfg": {
+  "type": "u32",
+  "description": "IPv6 mode",
+  "source": "node-acp"
+ },
+ "6fwl": {
+  "type": "cfb",
+  "description": "IPv6 firewall",
+  "source": "node-acp"
+ },
+ "6sfw": {
+  "type": "boo",
+  "description": "Enable IPv6 firewall",
+  "source": "node-acp"
+ },
+ "6trd": {
+  "type": "boo",
+  "description": "Allow Teredo",
+  "source": "node-acp"
+ },
+ "APID": {
+  "type": "u32",
+  "description": "Model",
+  "source": "node-acp"
+ },
+ "CLTM": {
+  "type": "cfb",
+  "description": "CLTM???",
+  "source": "node-acp"
+ },
+ "DRes": {
+  "type": "cfb",
+  "description": "DHCP reservations",
+  "source": "node-acp"
+ },
+ "DynS": {
+  "type": "cfb",
+  "description": "DNS/Bonjour",
+  "source": "node-acp"
+ },
+ "FlSu": {
+  "type": "boo",
+  "description": "",
+  "source": "survey"
+ },
+ "GPIs": {
+  "type": "bin",
+  "description": "GPIOs values",
+  "source": "node-acp"
+ },
+ "IDNm": {
+  "type": "str",
+  "description": "Time Capsule disk name",
+  "source": "survey"
+ },
+ "IGMP": {
+  "type": "boo",
+  "description": "Enable IGMP Snooping",
+  "source": "node-acp"
+ },
+ "LEDc": {
+  "type": "u32",
+  "description": "LED colour/pattern",
+  "source": "node-acp"
+ },
+ "LLnk": {
+  "type": "u32",
+  "description": "",
+  "source": "survey"
+ },
+ "MaSt": {
+  "type": "cfb",
+  "description": "USB Mass Storage Info",
+  "source": "node-acp"
+ },
+ "OTPR": {
+  "type": "hex",
+  "description": "machdep.otpval",
+  "source": "node-acp"
+ },
+ "PHYS": {
+  "type": "bin",
+  "description": "",
+  "source": "survey"
+ },
+ "Prof": {
+  "type": "cfb",
+  "description": "Current Profile",
+  "source": "node-acp"
+ },
+ "SUEn": {
+  "type": "boo",
+  "description": "Check for firmware update",
+  "source": "node-acp"
+ },
+ "SUFq": {
+  "type": "u32",
+  "description": "Update frequency",
+  "source": "node-acp"
+ },
+ "TMEn": {
+  "type": "hex",
+  "description": "TMEn???",
+  "source": "node-acp"
+ },
+ "USBi": {
+  "type": "cfb",
+  "description": "USB Info",
+  "source": "node-acp"
+ },
+ "WLnk": {
+  "type": "u32",
+  "description": "",
+  "source": "survey"
+ },
+ "WiFi": {
+  "type": "cfb",
+  "description": "Wi-Fi configuration",
+  "source": "node-acp"
+ },
+ "acPG": {
+  "type": "bin",
+  "description": "",
+  "source": "survey"
+ },
+ "acRB": {
+  "type": "dec",
+  "description": "Reboot device flag",
+  "source": "node-acp"
+ },
+ "acRF": {
+  "type": "dec",
+  "description": "Reset to factory defaults",
+  "source": "node-acp"
+ },
+ "acRI": {
+  "type": "dec",
+  "description": "Reload services??",
+  "source": "node-acp"
+ },
+ "acRN": {
+  "type": "dec",
+  "description": "Resets something... (?)",
+  "source": "node-acp"
+ },
+ "auCC": {
+  "type": "u32",
+  "description": "",
+  "source": "survey"
+ },
+ "auHE": {
+  "type": "boo",
+  "description": "HomeKit pairing enabled",
+  "source": "node-acp"
+ },
+ "auHK": {
+  "type": "bpl",
+  "description": "AirPlay HomeKit pairing data",
+  "source": "node-acp"
+ },
+ "auJD": {
+  "type": "u32",
+  "description": "",
+  "source": "survey"
+ },
+ "auNN": {
+  "type": "str",
+  "description": "Speaker Name",
+  "source": "survey"
+ },
+ "auNP": {
+  "type": "str",
+  "description": "AirPlay Password",
+  "source": "node-acp"
+ },
+ "auPr": {
+  "type": "boo",
+  "description": "",
+  "source": "survey"
+ },
+ "auRR": {
+  "type": "u16",
+  "description": "Enable AirPlay",
+  "source": "node-acp"
+ },
+ "bjSd": {
+  "type": "ui8",
+  "description": "",
+  "source": "survey"
+ },
+ "buil": {
+  "type": "str",
+  "description": "Build string?",
+  "source": "node-acp"
+ },
+ "card": {
+  "type": "str",
+  "description": "Hareware information??",
+  "source": "node-acp"
+ },
+ "cfpf": {
+  "type": "cfb",
+  "description": "??",
+  "source": "node-acp"
+ },
+ "chip": {
+  "type": "str",
+  "description": "SoC description",
+  "source": "node-acp"
+ },
+ "cks0": {
+  "type": "hex",
+  "description": "Bootloader Flash Checksum",
+  "source": "node-acp"
+ },
+ "cks1": {
+  "type": "hex",
+  "description": "Primary Flash Checksum",
+  "source": "node-acp"
+ },
+ "cks2": {
+  "type": "hex",
+  "description": "Secondary Flash Checksum",
+  "source": "node-acp"
+ },
+ "cloD": {
+  "type": "cfb",
+  "description": "??",
+  "source": "node-acp"
+ },
+ "ctim": {
+  "type": "hex",
+  "description": "Default Settings",
+  "source": "node-acp"
+ },
+ "dSpn": {
+  "type": "cfb",
+  "description": "Disk spin status?",
+  "source": "node-acp"
+ },
+ "dbug": {
+  "type": "hex",
+  "description": "Debug flags",
+  "source": "node-acp"
+ },
+ "dhBg": {
+  "type": "ip4",
+  "description": "DHCP server start address",
+  "source": "node-acp"
+ },
+ "dhDB": {
+  "type": "ip4",
+  "description": "",
+  "source": "survey"
+ },
+ "dhDE": {
+  "type": "ip4",
+  "description": "",
+  "source": "survey"
+ },
+ "dhDL": {
+  "type": "u32",
+  "description": "",
+  "source": "survey"
+ },
+ "dhDS": {
+  "type": "ip4",
+  "description": "",
+  "source": "survey"
+ },
+ "dhEn": {
+  "type": "ip4",
+  "description": "DHCP server end address",
+  "source": "node-acp"
+ },
+ "dhFl": {
+  "type": "u32",
+  "description": "",
+  "source": "survey"
+ },
+ "dhLe": {
+  "type": "u32",
+  "description": "DHCP server lease time",
+  "source": "node-acp"
+ },
+ "dhRo": {
+  "type": "ip4",
+  "description": "??",
+  "source": "node-acp"
+ },
+ "dhSL": {
+  "type": "cfb",
+  "description": "DHCP server leases",
+  "source": "node-acp"
+ },
+ "dhSN": {
+  "type": "ip4",
+  "description": "DHCP server subnet mask",
+  "source": "node-acp"
+ },
+ "diag": {
+  "type": "ui8",
+  "description": "diag???",
+  "source": "node-acp"
+ },
+ "dirf": {
+  "type": "hex",
+  "description": "",
+  "source": "survey"
+ },
+ "fe01": {
+  "type": "hex",
+  "description": "????",
+  "source": "node-acp"
+ },
+ "feat": {
+  "type": "str",
+  "description": "Supported features?",
+  "source": "node-acp"
+ },
+ "fire": {
+  "type": "cfb",
+  "description": "Firewall",
+  "source": "node-acp"
+ },
+ "fssp": {
+  "type": "str",
+  "description": "Disk password",
+  "source": "survey"
+ },
+ "fugp": {
+  "type": "str",
+  "description": "Firmware upgrade progress",
+  "source": "node-acp"
+ },
+ "gn6?": {
+  "type": "boo",
+  "description": "",
+  "source": "survey"
+ },
+ "gnBg": {
+  "type": "ip4",
+  "description": "Guest Network DHCP server start address",
+  "source": "node-acp"
+ },
+ "gnEn": {
+  "type": "ip4",
+  "description": "Guest Network DHCP server end address",
+  "source": "node-acp"
+ },
+ "gnFl": {
+  "type": "u32",
+  "description": "??",
+  "source": "node-acp"
+ },
+ "gnLe": {
+  "type": "u32",
+  "description": "Guest Network DHCP server lease time",
+  "source": "node-acp"
+ },
+ "gnRo": {
+  "type": "ip4",
+  "description": "Guest Network DHCP server router address",
+  "source": "node-acp"
+ },
+ "gnSN": {
+  "type": "ip4",
+  "description": "Guest Network DHCP server subnet mask",
+  "source": "node-acp"
+ },
+ "hw01": {
+  "type": "hex",
+  "description": "????",
+  "source": "node-acp"
+ },
+ "iCLH": {
+  "type": "cfb",
+  "description": "iCloud status",
+  "source": "node-acp"
+ },
+ "iCld": {
+  "type": "cfb",
+  "description": "Back to My Mac (iCloud) accounts",
+  "source": "node-acp"
+ },
+ "isAC": {
+  "type": "ui8",
+  "description": "Power",
+  "source": "node-acp"
+ },
+ "laCV": {
+  "type": "hex",
+  "description": "",
+  "source": "survey"
+ },
+ "laDS": {
+  "type": "boo",
+  "description": "",
+  "source": "survey"
+ },
+ "laIP": {
+  "type": "ip4",
+  "description": "LAN IPv4 address",
+  "source": "node-acp"
+ },
+ "laIS": {
+  "type": "hex",
+  "description": "",
+  "source": "survey"
+ },
+ "laMA": {
+  "type": "mac",
+  "description": "LAN MAC address",
+  "source": "node-acp"
+ },
+ "laNA": {
+  "type": "boo",
+  "description": "",
+  "source": "survey"
+ },
+ "laSD": {
+  "type": "u32",
+  "description": "",
+  "source": "survey"
+ },
+ "laSM": {
+  "type": "ip4",
+  "description": "LAN IPv4 subnet mask",
+  "source": "node-acp"
+ },
+ "lcVs": {
+  "type": "str",
+  "description": "lcVs Version String?",
+  "source": "node-acp"
+ },
+ "leAc": {
+  "type": "u32",
+  "description": "Status light",
+  "source": "node-acp"
+ },
+ "logm": {
+  "type": "log",
+  "description": "System log data",
+  "source": "node-acp"
+ },
+ "maAl": {
+  "type": "u32",
+  "description": "",
+  "source": "survey"
+ },
+ "maPr": {
+  "type": "u32",
+  "description": "",
+  "source": "survey"
+ },
+ "minS": {
+  "type": "str",
+  "description": "apple-minver",
+  "source": "node-acp"
+ },
+ "nDMZ": {
+  "type": "ip4",
+  "description": "NAT Default Host",
+  "source": "node-acp"
+ },
+ "naFl": {
+  "type": "u32",
+  "description": "Enable NAT-PMP",
+  "source": "node-acp"
+ },
+ "ntSV": {
+  "type": "str",
+  "description": "NTP Server Hostname",
+  "source": "node-acp"
+ },
+ "nvVs": {
+  "type": "hex",
+  "description": "",
+  "source": "survey"
+ },
+ "pECC": {
+  "type": "cfb",
+  "description": "PCIe ECC Blob?",
+  "source": "node-acp"
+ },
+ "pePW": {
+  "type": "str",
+  "description": "PPPoE password",
+  "source": "node-acp"
+ },
+ "peUN": {
+  "type": "str",
+  "description": "PPPoE username",
+  "source": "node-acp"
+ },
+ "prnI": {
+  "type": "str",
+  "description": "USB Printer Name",
+  "source": "node-acp"
+ },
+ "prnR": {
+  "type": "bin",
+  "description": "USB Priner Info???",
+  "source": "node-acp"
+ },
+ "prni": {
+  "type": "cfb",
+  "description": "USB Printer Info",
+  "source": "node-acp"
+ },
+ "prop": {
+  "type": "str",
+  "description": "Valid acp properties",
+  "source": "node-acp"
+ },
+ "rCAL": {
+  "type": "cfb",
+  "description": "Radio calibration data?",
+  "source": "node-acp"
+ },
+ "raCh": {
+  "type": "u32",
+  "description": "Radio channel",
+  "source": "survey"
+ },
+ "raDS": {
+  "type": "boo",
+  "description": "Enable DHCP server",
+  "source": "node-acp"
+ },
+ "raIE": {
+  "type": "boo",
+  "description": "",
+  "source": "survey"
+ },
+ "raII": {
+  "type": "hex",
+  "description": "",
+  "source": "survey"
+ },
+ "raLC": {
+  "type": "hex",
+  "description": "",
+  "source": "survey"
+ },
+ "raLF": {
+  "type": "hex",
+  "description": "",
+  "source": "survey"
+ },
+ "raMA": {
+  "type": "mac",
+  "description": "Wi-Fi MAC address",
+  "source": "node-acp"
+ },
+ "raMd": {
+  "type": "u16",
+  "description": "Radio PHY mode",
+  "source": "survey"
+ },
+ "raNA": {
+  "type": "boo",
+  "description": "Enable NAT",
+  "source": "node-acp"
+ },
+ "raNm": {
+  "type": "str",
+  "description": "Radio name",
+  "source": "node-acp"
+ },
+ "raPo": {
+  "type": "u16",
+  "description": "Radio transmit power",
+  "source": "survey"
+ },
+ "raSL": {
+  "type": "cfb",
+  "description": "Connected Wi-Fi clients",
+  "source": "node-acp"
+ },
+ "raSR": {
+  "type": "cfb",
+  "description": "Wi-Fi scan results",
+  "source": "node-acp"
+ },
+ "raSt": {
+  "type": "u32",
+  "description": "Radio mode (0 on, 3 off)",
+  "source": "survey"
+ },
+ "raWB": {
+  "type": "boo",
+  "description": "",
+  "source": "survey"
+ },
+ "rteI": {
+  "type": "cfb",
+  "description": "rteI Blob",
+  "source": "node-acp"
+ },
+ "sPLL": {
+  "type": "cfb",
+  "description": "??",
+  "source": "node-acp"
+ },
+ "seFl": {
+  "type": "bin",
+  "description": "????",
+  "source": "node-acp"
+ },
+ "slCl": {
+  "type": "ip4",
+  "description": "Syslog Destination",
+  "source": "survey"
+ },
+ "slfl": {
+  "type": "u32",
+  "description": "",
+  "source": "survey"
+ },
+ "slvl": {
+  "type": "u32",
+  "description": "System log level",
+  "source": "node-acp"
+ },
+ "snAF": {
+  "type": "u32",
+  "description": "Disable SNMP over WAN",
+  "source": "node-acp"
+ },
+ "srcv": {
+  "type": "str",
+  "description": "Source version",
+  "source": "node-acp"
+ },
+ "ssSK": {
+  "type": "str",
+  "description": "Apple SKU",
+  "source": "node-acp"
+ },
+ "stat": {
+  "type": "cfb",
+  "description": "System debug data",
+  "source": "node-acp"
+ },
+ "sttE": {
+  "type": "boo",
+  "description": "Send AirPort Analytics data to Apple",
+  "source": "node-acp"
+ },
+ "syAM": {
+  "type": "str",
+  "description": "Model identifier",
+  "source": "node-acp"
+ },
+ "syAP": {
+  "type": "u32",
+  "description": "Product ID",
+  "source": "node-acp"
+ },
+ "syAR": {
+  "type": "cfb",
+  "description": "syAR blob",
+  "source": "node-acp"
+ },
+ "syBL": {
+  "type": "str",
+  "description": "Bootloader version string",
+  "source": "node-acp"
+ },
+ "syCt": {
+  "type": "str",
+  "description": "Contact",
+  "source": "survey"
+ },
+ "syDs": {
+  "type": "str",
+  "description": "System description",
+  "source": "node-acp"
+ },
+ "syFl": {
+  "type": "hex",
+  "description": "????",
+  "source": "node-acp"
+ },
+ "syGP": {
+  "type": "str",
+  "description": "Router guest password???",
+  "source": "node-acp"
+ },
+ "syIg": {
+  "type": "cfb",
+  "description": "Ignored status codes",
+  "source": "node-acp"
+ },
+ "syIn": {
+  "type": "str",
+  "description": "System information???",
+  "source": "node-acp"
+ },
+ "syLR": {
+  "type": "cfb",
+  "description": "syLR blob",
+  "source": "node-acp"
+ },
+ "syLo": {
+  "type": "str",
+  "description": "Location",
+  "source": "survey"
+ },
+ "syMS": {
+  "type": "str",
+  "description": "MLB serial number",
+  "source": "node-acp"
+ },
+ "syNm": {
+  "type": "str",
+  "description": "Device name",
+  "source": "node-acp"
+ },
+ "syPR": {
+  "type": "str",
+  "description": "syPR string???",
+  "source": "node-acp"
+ },
+ "syPW": {
+  "type": "str",
+  "description": "Router administration password",
+  "source": "node-acp"
+ },
+ "syRe": {
+  "type": "u32",
+  "description": "Country",
+  "source": "node-acp"
+ },
+ "sySI": {
+  "type": "cfb",
+  "description": "System info blob?",
+  "source": "node-acp"
+ },
+ "sySK": {
+  "type": "u32",
+  "description": "",
+  "source": "survey"
+ },
+ "sySN": {
+  "type": "str",
+  "description": "Serial number",
+  "source": "node-acp"
+ },
+ "sySt": {
+  "type": "cfb",
+  "description": "System Sstatus",
+  "source": "node-acp"
+ },
+ "syUT": {
+  "type": "u32",
+  "description": "System uptime",
+  "source": "node-acp"
+ },
+ "syVr": {
+  "type": "str",
+  "description": "System version???",
+  "source": "node-acp"
+ },
+ "syVs": {
+  "type": "str",
+  "description": "System version",
+  "source": "node-acp"
+ },
+ "tACL": {
+  "type": "cfb",
+  "description": "Timed Access Control",
+  "source": "node-acp"
+ },
+ "time": {
+  "type": "u32",
+  "description": "System time",
+  "source": "node-acp"
+ },
+ "timz": {
+  "type": "cfb",
+  "description": "Time Zone",
+  "source": "node-acp"
+ },
+ "tmpC": {
+  "type": "u16",
+  "description": "",
+  "source": "survey"
+ },
+ "usbF": {
+  "type": "u32",
+  "description": "File sharing flags (0x04 off, 0x40 password protected)",
+  "source": "survey"
+ },
+ "usrd": {
+  "type": "cfb",
+  "description": "Disk Sharing users",
+  "source": "node-acp"
+ },
+ "uuid": {
+  "type": "uid",
+  "description": "Device UUID",
+  "source": "node-acp"
+ },
+ "waC1": {
+  "type": "ip4",
+  "description": "Automatically obtained IPv4 DNS server #1",
+  "source": "node-acp"
+ },
+ "waC2": {
+  "type": "ip4",
+  "description": "Automatically obtained IPv4 DNS server #2",
+  "source": "node-acp"
+ },
+ "waC3": {
+  "type": "ip4",
+  "description": "Automatically obtained IPv4 DNS server #3",
+  "source": "node-acp"
+ },
+ "waCD": {
+  "type": "str",
+  "description": "Domain Name",
+  "source": "survey"
+ },
+ "waCV": {
+  "type": "hex",
+  "description": "Configure IPv4",
+  "source": "node-acp"
+ },
+ "waD1": {
+  "type": "ip4",
+  "description": "IPv4 DNS server #1",
+  "source": "node-acp"
+ },
+ "waD2": {
+  "type": "ip4",
+  "description": "IPv4 DNS server #2",
+  "source": "node-acp"
+ },
+ "waD3": {
+  "type": "ip4",
+  "description": "IPv4 DNS server #3",
+  "source": "node-acp"
+ },
+ "waDC": {
+  "type": "str",
+  "description": "WAN DHCP client ID",
+  "source": "node-acp"
+ },
+ "waDI": {
+  "type": "cfb",
+  "description": "WAN DHCP info?",
+  "source": "node-acp"
+ },
+ "waDN": {
+  "type": "str",
+  "description": "DNS search domain",
+  "source": "node-acp"
+ },
+ "waDS": {
+  "type": "boo",
+  "description": "",
+  "source": "survey"
+ },
+ "waIP": {
+  "type": "ip4",
+  "description": "WAN IPv4 address",
+  "source": "node-acp"
+ },
+ "waIS": {
+  "type": "hex",
+  "description": "",
+  "source": "survey"
+ },
+ "waIn": {
+  "type": "bin",
+  "description": "WAN interface mode?",
+  "source": "node-acp"
+ },
+ "waLL": {
+  "type": "ip4",
+  "description": "IPv4 local link address??",
+  "source": "node-acp"
+ },
+ "waMA": {
+  "type": "mac",
+  "description": "WAN MAC address",
+  "source": "node-acp"
+ },
+ "waNM": {
+  "type": "boo",
+  "description": "Disable setup over WAN",
+  "source": "node-acp"
+ },
+ "waRA": {
+  "type": "ip4",
+  "description": "WAN IPv4 router address",
+  "source": "node-acp"
+ },
+ "waRO": {
+  "type": "boo",
+  "description": "",
+  "source": "survey"
+ },
+ "waSD": {
+  "type": "u32",
+  "description": "Ethernet WAN Port",
+  "source": "node-acp"
+ },
+ "waSM": {
+  "type": "ip4",
+  "description": "WAN IPv4 subnet mask",
+  "source": "node-acp"
+ },
+ "wbAC": {
+  "type": "boo",
+  "description": "Enable wide-area Bonjour DNS-SD",
+  "source": "node-acp"
+ },
+ "wbEn": {
+  "type": "boo",
+  "description": "Enable wide-area Bonjour",
+  "source": "node-acp"
+ },
+ "wbHN": {
+  "type": "str",
+  "description": "Wide-area Bonjour hostname",
+  "source": "node-acp"
+ },
+ "wbHP": {
+  "type": "str",
+  "description": "Wide-area Bonjour TSIG pass",
+  "source": "node-acp"
+ },
+ "wbHU": {
+  "type": "str",
+  "description": "Wide-area Bonjour TSIG key",
+  "source": "node-acp"
+ },
+ "wdLs": {
+  "type": "hex",
+  "description": "WDS nodes",
+  "source": "survey"
+ },
+ "wsci": {
+  "type": "cfb",
+  "description": "wsci Blob",
+  "source": "node-acp"
+ }
+}

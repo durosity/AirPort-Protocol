@@ -1,0 +1,77 @@
+{
+ "WiFi.radios[].raSt": {
+  "0": "create a network",
+  "1": "join a network (label only)",
+  "3": "Wi-Fi off"
+ },
+ "WiFi.radios[].raWM": {
+  "0": "none",
+  "1": "WEP",
+  "2": "WEP",
+  "3": "WPA Personal",
+  "4": "WPA/WPA2 Personal",
+  "5": "WPA2 Personal",
+  "6": "seen as WPA/WPA2 by a Wi-Fi scan (unconfirmed)",
+  "7": "seen as WPA/WPA2 by a Wi-Fi scan (unconfirmed)"
+ },
+ "WiFi.radios[].raMd": {
+  "1": "802.11b only",
+  "2": "802.11b/g",
+  "3": "802.11g only",
+  "4": "802.11a only",
+  "5": "802.11n (802.11a)",
+  "6": "802.11n (802.11b/g)",
+  "7": "802.11n only (2.4GHz)",
+  "8": "802.11n only (5GHz)"
+ },
+ "WiFi.radios[].raPo": {
+  "100": "100%",
+  "50": "50%",
+  "25": "25%",
+  "10": "10%"
+ },
+ "WiFi.radios[].raWE": "WPA pre-shared key: PBKDF2-HMAC-SHA1(password, SSID, 4096, 32)",
+ "leAc": {
+  "1": "always on",
+  "2": "flash on activity"
+ },
+ "usbF": {
+  "0x04": "file sharing off",
+  "0x40": "shared disks password protected (disk password if fssp is set, else the device password)"
+ },
+ "tACL.entries[].wirelessAccessTimes": {
+  "t=S-E": "every day, S:00 to E:00",
+  "days=MTWTFSS;t=S-E": "7-character Monday..Sunday mask, letter = included, '-' = excluded (e.g. mtwtf-- weekdays, -----s- Saturday)",
+  "t=0-0": "unlimited"
+ },
+ "sySt.problems[].code": {
+  "6gdn": "IPv6 Tunnel Error",
+  "6rEr": "IPv6 Settings Incorrect",
+  "6rdn": "IPv6 Relay Error",
+  "DubN": "Double NAT",
+  "Ifsc": "Internal disk needs repair",
+  "Ifsl": "Internal disk space is low",
+  "SSdF": "AirPort Time Capsule disk is failing",
+  "bsWD": "Extended Network",
+  "fsck": "Disk needs repair",
+  "fslo": "Disk space is low",
+  "mgrt": "Migration Interrupted",
+  "nDNS": "No DNS Servers",
+  "opNW": "Unsecured Wireless Network",
+  "ppBP": "PPPoE Password",
+  "ppNS": "PPPoE Server",
+  "pubP": "Default Password",
+  "raNN": "Wireless Network",
+  "rdNS": "RADIUS Server",
+  "unsD": "Unsupported Disk",
+  "upAv": "Firmware update available",
+  "usbp": "USB Power",
+  "waCF": "Setup over WAN",
+  "waNI": "Internet Connection",
+  "waRg": "Conflicting Guest DHCP Range",
+  "waRj": "Conflicting DHCP Range",
+  "waSN": "SNMP over WAN",
+  "wbAu": "Bonjour Authentication",
+  "wdsP": "WDS Error"
+ }
+}
