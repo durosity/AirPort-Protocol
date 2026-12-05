@@ -1,6 +1,6 @@
 # AirPort base station protocols: what we know
 
-Notes from building and testing [Indigo-AirPort](https://github.com/durosity/Indigo-AirPort) against real hardware. Everything marked
+Notes from building and testing this plugin against real hardware. Everything marked
 **verified** was observed on a real unit; anything else is labelled as from another
 source or unconfirmed. Corrections and reports from other models are very welcome.
 
@@ -41,7 +41,12 @@ sharing passwords), `auNP` (AirPlay password, only present while one is set).
 - Units often close the session after a write, sometimes before replying. Log in again and
   read back to confirm.
 - Exceptions that apply at once without a restart: the AirPlay password (`auNP`) and the
-  status light (`leAc`). The AirPlay name (`auNN`) needs a restart.
+  status light (`leAc`). The AirPlay name (`auNN`) needs a restart, and so does turning
+  AirPlay (`auRR`) back on (verified: the speaker reappeared only after a restart).
+- Send the restart (`acRB`) on a fresh session: after a write, a restart request on the
+  same session can be silently dropped.
+- Write each property on its own session too: after one write a unit may close the
+  session and drop the next request (TimeCapsule6,113).
 - **Write one property per message.** A set request carrying several properties has
   twice left a 7.8.1 unit's admin service dead (TCP 5009 refused, everything else working)
   until it was power-cycled: AirPort5,105 with five properties, TimeCapsule6,113 with two
@@ -128,7 +133,7 @@ re-encoded or the unit sees a different blob. `radios` is a list, one dict per r
 Every field in this table except `raWM`/`raMd` values beyond those listed, `raWC`, `raRo` and
 `dWDS` was written, survived a restart and read back correctly on AirPort5,105 (one radio),
 AirPort10,115 and TimeCapsule6,113 (two radios, including guest `Enabled`), using
-`dev/tools/acp_battery.py` from [Indigo-AirPort](https://github.com/durosity/Indigo-AirPort).
+`dev/tools/acp_battery.py`.
 
 Single-radio units (AirPort5,105) also expose `raSt`, `raCh`, `raNm` etc. as top-level
 properties; they follow the `WiFi` blob automatically.
