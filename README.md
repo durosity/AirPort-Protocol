@@ -33,6 +33,18 @@ Settings still to map include router mode and DHCP, port mappings, PPPoE, the Gr
 list, and options only older AirPort Utility versions show. See [docs/MODELS.md](docs/MODELS.md) for the
 full table.
 
+### Tested firmware
+
+| Model | Firmware tested |
+|---|---|
+| AirPort Base Station "Graphite" (M5757) | 3.84 |
+| AirPort Base Station "Snow" (M8440) | 4.0.9 |
+| AirPort Extreme 802.11n (A1143, AirPort5,105) | 7.8.1 |
+| AirPort Express 3rd gen (A1392, AirPort10,115) | 7.8.1 |
+| Time Capsule 4th gen (A1409, TimeCapsule6,113) | 7.8.1 |
+
+Everything was tested only on the firmware versions above. **Some functionality may not work correctly on other firmware versions**, even on the same model: settings can move, change format or behave differently between releases. If something misbehaves on your unit, please open an issue with its model number and firmware version.
+
 ## Tools
 
 The working implementation lives in [Indigo-AirPort](https://github.com/durosity/Indigo-AirPort): a
