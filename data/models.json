@@ -35,8 +35,8 @@
    "protocol": "ACP (SRP login)",
    "productId": 107,
    "syAM": "AirPort4,107",
-   "firmware": "7.6.9",
-   "notes": "first-time setup from factory reset verified over Ethernet"
+   "firmware": "7.6.9, 7.8.1",
+   "notes": "first-time setup and router mode verified on 7.6.9; settings battery identical on 7.8.1 (Apple still offers the 7.8.1 update to this model)"
   },
   {
    "model": "AirPort Extreme 802.11n",
