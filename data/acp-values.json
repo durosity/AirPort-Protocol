@@ -57,7 +57,7 @@
   "t=0-0": "unlimited",
   "days=MTWTFSS;t=S-E": "7-character Monday..Sunday mask, letter = included, '-' = excluded, e.g. days=mtwtf--;t=11-14 (weekdays), days=-----s-;t=10-12 (Saturday)"
  },
- "tACL": "AirPort Utility keeps a catch-all first entry for 00:00:00:00:00:00 ('Unlimited', t=0-0, expiryTime 2^64-1) and turns acEn on for each radio",
+ "tACL": "AirPort Utility keeps a catch-all first entry for 00:00:00:00:00:00 ('Unlimited', t=0-0, expiryTime 2^64-1) and turns acEn on for each radio; the list is only loaded when the unit starts, so changes need a restart (verified)",
  "sySt.problems[].code": {
   "6gdn": "IPv6 Tunnel Error",
   "6rEr": "IPv6 Settings Incorrect",
