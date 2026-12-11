@@ -47,6 +47,10 @@ full table.
 
 Everything was tested only on the firmware versions above. **Some functionality may not work correctly on other firmware versions**, even on the same model: settings can move, change format or behave differently between releases. If something misbehaves on your unit, please open an issue with its model number and firmware version.
 
+## Help test other models
+
+Owners of untested models (especially the **802.11ac AirPort Extreme and Time Capsule**) can produce a report with the [Indigo-AirPort](https://github.com/durosity/Indigo-AirPort) plugin's **Create Diagnostic Report…** menu item. It records every setting the unit reports with passwords, names, serial numbers, MAC and IP addresses removed. Please attach it to an issue here or on Indigo-AirPort, with the model number from the base of the unit.
+
 ## Tools
 
 The working implementation lives in [Indigo-AirPort](https://github.com/durosity/Indigo-AirPort): a
