@@ -28,7 +28,7 @@ Everything marked **verified** was observed on real hardware. Anything else says
 | Family | Tested | Still to do |
 |---|---|---|
 | AirPort Base Station / Extreme | Graphite, Snow, 802.11g Extreme (A1034), 802.11n Extreme (A1143) | later 802.11n and 802.11ac Extremes |
-| AirPort Express | 1st gen (802.11g), 3rd gen (A1392) | 2nd gen (A1264, on order) |
+| AirPort Express | all three generations (A1088, A1264, A1392) | none |
 | Time Capsule | 4th gen (A1409) | 1st to 3rd gen, 802.11ac |
 
 Settings still to map include router mode and DHCP, port mappings, PPPoE, the Graphite's access control
@@ -43,6 +43,7 @@ full table.
 | AirPort Base Station "Snow" (M8440) | 4.0.9 |
 | AirPort Extreme 802.11g (A1034) | 5.7 |
 | AirPort Express 1st gen (A1088) | 6.3 |
+| AirPort Express 2nd gen (A1264, AirPort4,107) | 7.6.9 |
 | AirPort Extreme 802.11n (A1143, AirPort5,105) | 7.8.1 |
 | AirPort Express 3rd gen (A1392, AirPort10,115) | 7.8.1 |
 | Time Capsule 4th gen (A1409, TimeCapsule6,113) | 7.8.1 |

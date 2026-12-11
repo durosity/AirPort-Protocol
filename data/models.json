@@ -30,6 +30,15 @@
    "firmware": "6.3"
   },
   {
+   "model": "AirPort Express 802.11n (2nd gen)",
+   "number": "A1264",
+   "protocol": "ACP (SRP login)",
+   "productId": 107,
+   "syAM": "AirPort4,107",
+   "firmware": "7.6.9",
+   "notes": "first-time setup from factory reset verified over Ethernet"
+  },
+  {
    "model": "AirPort Extreme 802.11n",
    "number": "A1143",
    "protocol": "ACP (SRP login)",
@@ -55,7 +64,6 @@
   }
  ],
  "untested": [
-  "A1264 (AirPort Express 802.11n, 2nd gen)",
   "A1301, A1354, A1408 (AirPort Extreme 802.11n)",
   "A1254, A1302, A1355 (Time Capsule 802.11n)",
   "A1521 (AirPort Extreme 802.11ac)",
