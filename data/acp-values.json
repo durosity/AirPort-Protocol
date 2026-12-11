@@ -1,10 +1,11 @@
 {
- "WiFi.radios[].raSt": {
-  "0": "create a network",
+ "WiFi.radios[].raSt (and top-level raSt on ACP v1)": {
+  "0": "Wi-Fi on (create a network)",
   "1": "join a network (label only)",
-  "3": "Wi-Fi off"
+  "3": "Wi-Fi off",
+  "_note": "The AirPort Snow stores raSt but its radio ignores it; the 802.11g Express and Extreme honour it after a restart."
  },
- "WiFi.radios[].raWM": {
+ "WiFi.radios[].raWM (and top-level raWM on ACP v1)": {
   "0": "none",
   "1": "WEP",
   "2": "WEP",
@@ -14,6 +15,8 @@
   "6": "seen as WPA/WPA2 by a Wi-Fi scan (unconfirmed)",
   "7": "seen as WPA/WPA2 by a Wi-Fi scan (unconfirmed)"
  },
+ "raCr": "Wi-Fi password, stored as data (bytes) once set",
+ "raWE": "WPA pre-shared key: PBKDF2-HMAC-SHA1(password, network name, 4096 iterations, 32 bytes). Recompute whenever a secured network's name or password changes. Same on 802.11n and 802.11g units.",
  "WiFi.radios[].raMd": {
   "1": "802.11b only",
   "2": "802.11b/g",
@@ -22,28 +25,39 @@
   "5": "802.11n (802.11a)",
   "6": "802.11n (802.11b/g)",
   "7": "802.11n only (2.4GHz)",
-  "8": "802.11n only (5GHz)"
+  "8": "802.11n only (5GHz)",
+  "_verified": "1, 2, 4, 6 and 8 by Wi-Fi scan; 3 and 7 accepted but look like 2 and 6 to a scan"
  },
+ "WiFi.radios[].raCA / raCh": "raCA true = automatic channel: the unit picks a channel after each restart and reports it in raCh. A fixed channel needs raCA false (also on ACP v1, where raCh is otherwise ignored). With raCA on and the radio off, the 802.11g Extreme reports channel 1.",
  "WiFi.radios[].raPo": {
   "100": "100%",
   "50": "50%",
   "25": "25%",
   "10": "10%"
  },
- "WiFi.radios[].raWE": "WPA pre-shared key: PBKDF2-HMAC-SHA1(password, SSID, 4096, 32)",
+ "WiFi.radios[].vaps[0]": "guest network: Enabled, raNm, raWM (values as above); securing it adds raCr, raWE, raSk (true), raKT (3600), raEA, rTSN",
  "leAc": {
   "1": "always on",
-  "2": "flash on activity"
+  "2": "flash on activity",
+  "0": "used by the 802.11g Extreme (firmware 5.7); meaning not yet confirmed"
  },
  "usbF": {
   "0x04": "file sharing off",
-  "0x40": "shared disks password protected (disk password if fssp is set, else the device password)"
+  "0x40": "shared disks password protected (a disk password if fssp is set, else the device password)",
+  "_observed": "0x410 accounts, 0x414 sharing off, 0x450 disk or device password (TimeCapsule6,113)"
  },
+ "fssp": "Time Capsule disk password; absent until set, empty when the device password is used",
+ "slCl": "syslog destination, 4-byte IPv4 address; absent until set; logs start after a restart (802.11n units)",
+ "slvl": "syslog level 0-7; closes the session on write and reads back the new value a moment later",
+ "auNP": "AirPlay password; absent until set; applies immediately",
+ "auNN": "AirPlay / AirTunes speaker name; needs a restart",
+ "auRR": "AirPlay on (1) / off (0); turning it back on needs a restart",
  "tACL.entries[].wirelessAccessTimes": {
   "t=S-E": "every day, S:00 to E:00",
-  "days=MTWTFSS;t=S-E": "7-character Monday..Sunday mask, letter = included, '-' = excluded (e.g. mtwtf-- weekdays, -----s- Saturday)",
-  "t=0-0": "unlimited"
+  "t=0-0": "unlimited",
+  "days=MTWTFSS;t=S-E": "7-character Monday..Sunday mask, letter = included, '-' = excluded, e.g. days=mtwtf--;t=11-14 (weekdays), days=-----s-;t=10-12 (Saturday)"
  },
+ "tACL": "AirPort Utility keeps a catch-all first entry for 00:00:00:00:00:00 ('Unlimited', t=0-0, expiryTime 2^64-1) and turns acEn on for each radio",
  "sySt.problems[].code": {
   "6gdn": "IPv6 Tunnel Error",
   "6rEr": "IPv6 Settings Incorrect",
@@ -73,5 +87,6 @@
   "waSN": "SNMP over WAN",
   "wbAu": "Bonjour Authentication",
   "wdsP": "WDS Error"
- }
+ },
+ "USBi (ACP v1, 802.11g Extreme)": "text describing what is plugged into the USB port, e.g. 'Apple Mice: 0; Apple KB: 0; Printer: No printer found'"
 }

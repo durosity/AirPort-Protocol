@@ -17,7 +17,9 @@ units, and so they stay useful.
 | [data/acp-properties.json](data/acp-properties.json) | Property codes with their value types and meanings |
 | [data/acp-values.json](data/acp-values.json) | What the values of key settings mean (security modes, radio modes, network mode, status light, file sharing flags, timed access format, problem codes) |
 | [data/acp-label-only.json](data/acp-label-only.json) | Further codes AirPort Utility names, whose value types haven't been seen yet |
-| [data/graphite-config.json](data/graphite-config.json) | The Graphite's configuration block: OIDs, checksum, and field offsets |
+| [data/acp-v1-tags.json](data/acp-v1-tags.json) | Properties of ACP version 1 units (Snow, 802.11g Express and Extreme): types, which are obfuscated on the wire, which are secret |
+| [data/graphite-config.json](data/graphite-config.json) | The Graphite's configuration block: OIDs, checksums, community handling, field offsets, and which fields have been written successfully |
+| [data/models.json](data/models.json) | Tested models with protocol, product ID, model identifier and firmware, and the models still untested |
 
 Everything marked **verified** was observed on real hardware. Anything else says where it came from.
 

@@ -1,0 +1,64 @@
+{
+ "_about": "Models tested so far. productId is syAP (ACP) or the equivalent on ACP v1.",
+ "tested": [
+  {
+   "model": "AirPort Base Station 'Graphite'",
+   "number": "M5757",
+   "protocol": "SNMPv1",
+   "firmware": "3.84"
+  },
+  {
+   "model": "AirPort Base Station 'Snow' (Dual Ethernet)",
+   "number": "M8440",
+   "protocol": "ACP v1",
+   "productId": 1,
+   "firmware": "4.0.9",
+   "notes": "also answers SNMP with its password (MIB-II and Karlnet only, no config block); stores but ignores Wi-Fi off"
+  },
+  {
+   "model": "AirPort Extreme 802.11g",
+   "number": "A1034",
+   "protocol": "ACP v1",
+   "productId": 3,
+   "firmware": "5.7"
+  },
+  {
+   "model": "AirPort Express 802.11g",
+   "number": "A1088",
+   "protocol": "ACP v1",
+   "productId": 102,
+   "firmware": "6.3"
+  },
+  {
+   "model": "AirPort Extreme 802.11n",
+   "number": "A1143",
+   "protocol": "ACP (SRP login)",
+   "productId": 105,
+   "syAM": "AirPort5,105",
+   "firmware": "7.8.1"
+  },
+  {
+   "model": "AirPort Express 802.11n (3rd gen)",
+   "number": "A1392",
+   "protocol": "ACP (SRP login)",
+   "productId": 115,
+   "syAM": "AirPort10,115",
+   "firmware": "7.8.1"
+  },
+  {
+   "model": "Time Capsule 802.11n (4th gen)",
+   "number": "A1409",
+   "protocol": "ACP (SRP login)",
+   "productId": 113,
+   "syAM": "TimeCapsule6,113",
+   "firmware": "7.8.1"
+  }
+ ],
+ "untested": [
+  "A1264 (AirPort Express 802.11n, 2nd gen)",
+  "A1301, A1354, A1408 (AirPort Extreme 802.11n)",
+  "A1254, A1302, A1355 (Time Capsule 802.11n)",
+  "A1521 (AirPort Extreme 802.11ac)",
+  "A1470 (AirPort Time Capsule 802.11ac)"
+ ]
+}

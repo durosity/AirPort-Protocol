@@ -1,0 +1,375 @@
+{
+ "_about": "Properties read from ACP version 1 units (AirPort Snow, AirPort Express and Extreme 802.11g). 'obfuscated' values are XOR-ed with the protocol's fixed keystream on the wire.",
+ "USBi": {
+  "type": "str",
+  "obfuscated": false,
+  "description": "USB devices",
+  "secret": false
+ },
+ "acEn": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "Access control",
+  "secret": false
+ },
+ "acTa": {
+  "type": "hex",
+  "obfuscated": true,
+  "description": "Access control table",
+  "secret": false
+ },
+ "auNN": {
+  "type": "str",
+  "obfuscated": false,
+  "description": "AirTunes speaker name",
+  "secret": false
+ },
+ "auRR": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "AirTunes on",
+  "secret": false
+ },
+ "dhBg": {
+  "type": "ip",
+  "obfuscated": true,
+  "description": "DHCP range start",
+  "secret": false
+ },
+ "dhEn": {
+  "type": "ip",
+  "obfuscated": true,
+  "description": "DHCP range end",
+  "secret": false
+ },
+ "dhLe": {
+  "type": "uint",
+  "obfuscated": true,
+  "description": "DHCP lease time",
+  "secret": false
+ },
+ "laDS": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "DHCP on LAN Ethernet",
+  "secret": false
+ },
+ "laIP": {
+  "type": "ip",
+  "obfuscated": true,
+  "description": "Private LAN address",
+  "secret": false
+ },
+ "laMA": {
+  "type": "mac",
+  "obfuscated": false,
+  "description": "LAN MAC address",
+  "secret": false
+ },
+ "laSM": {
+  "type": "ip",
+  "obfuscated": true,
+  "description": "Private LAN subnet mask",
+  "secret": false
+ },
+ "leAc": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "Status light mode",
+  "secret": false
+ },
+ "moAD": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "Automatic dial",
+  "secret": false
+ },
+ "moAP": {
+  "type": "str",
+  "obfuscated": true,
+  "description": "Secondary phone number",
+  "secret": true
+ },
+ "moCC": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "Phone country code",
+  "secret": false
+ },
+ "moID": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "Modem timeout",
+  "secret": false
+ },
+ "moPD": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "Pulse dialling",
+  "secret": false
+ },
+ "moPN": {
+  "type": "str",
+  "obfuscated": true,
+  "description": "Primary phone number",
+  "secret": true
+ },
+ "peAC": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "PPPoE auto connect",
+  "secret": false
+ },
+ "peID": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "PPPoE idle timeout",
+  "secret": false
+ },
+ "peSC": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "PPPoE stay connected",
+  "secret": false
+ },
+ "pmTa": {
+  "type": "hex",
+  "obfuscated": true,
+  "description": "Port mappings",
+  "secret": false
+ },
+ "raCA": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "Automatic channel",
+  "secret": false
+ },
+ "raCh": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "Channel",
+  "secret": false
+ },
+ "raCl": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "Closed network",
+  "secret": false
+ },
+ "raCr": {
+  "type": "str",
+  "obfuscated": true,
+  "description": "Wi-Fi password",
+  "secret": true
+ },
+ "raDS": {
+  "type": "uint",
+  "obfuscated": true,
+  "description": "DHCP server",
+  "secret": false
+ },
+ "raDe": {
+  "type": "hex",
+  "obfuscated": false,
+  "description": "Access point density",
+  "secret": false
+ },
+ "raMA": {
+  "type": "mac",
+  "obfuscated": false,
+  "description": "Wi-Fi MAC address",
+  "secret": false
+ },
+ "raMd": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "Radio mode",
+  "secret": false
+ },
+ "raMu": {
+  "type": "hex",
+  "obfuscated": false,
+  "description": "Multicast rate",
+  "secret": false
+ },
+ "raNA": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "NAT",
+  "secret": false
+ },
+ "raNm": {
+  "type": "str",
+  "obfuscated": true,
+  "description": "Network name",
+  "secret": false
+ },
+ "raPo": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "Transmit power (%)",
+  "secret": false
+ },
+ "raRo": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "Interference robustness",
+  "secret": false
+ },
+ "raSt": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "Radio mode (0 = on, 3 = off on newer models)",
+  "secret": false
+ },
+ "raVs": {
+  "type": "str",
+  "obfuscated": false,
+  "description": "Radio firmware version",
+  "secret": false
+ },
+ "raWB": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "Wireless to Ethernet bridging",
+  "secret": false
+ },
+ "raWE": {
+  "type": "hex",
+  "obfuscated": true,
+  "description": "Wi-Fi key (WPA: PBKDF2-SHA1 of password and network name)",
+  "secret": true
+ },
+ "raWM": {
+  "type": "hex",
+  "obfuscated": false,
+  "description": "Encryption switch",
+  "secret": false
+ },
+ "slCl": {
+  "type": "ip",
+  "obfuscated": false,
+  "description": "Syslog destination",
+  "secret": false
+ },
+ "slvl": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "Syslog level",
+  "secret": false
+ },
+ "syAP": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "Product ID",
+  "secret": false
+ },
+ "syCt": {
+  "type": "str",
+  "obfuscated": true,
+  "description": "Contact",
+  "secret": false
+ },
+ "syDs": {
+  "type": "str",
+  "obfuscated": false,
+  "description": "System description",
+  "secret": false
+ },
+ "syLo": {
+  "type": "str",
+  "obfuscated": true,
+  "description": "Location",
+  "secret": false
+ },
+ "syNm": {
+  "type": "str",
+  "obfuscated": true,
+  "description": "Base station name",
+  "secret": false
+ },
+ "syPR": {
+  "type": "str",
+  "obfuscated": true,
+  "description": "Read community",
+  "secret": true
+ },
+ "syPW": {
+  "type": "str",
+  "obfuscated": true,
+  "description": "Admin password",
+  "secret": true
+ },
+ "syUT": {
+  "type": "uint",
+  "obfuscated": false,
+  "description": "Uptime (seconds)",
+  "secret": false
+ },
+ "syVs": {
+  "type": "str",
+  "obfuscated": false,
+  "description": "Firmware version",
+  "secret": false
+ },
+ "waCV": {
+  "type": "hex",
+  "obfuscated": false,
+  "description": "Configuration mode",
+  "secret": false
+ },
+ "waD1": {
+  "type": "ip",
+  "obfuscated": true,
+  "description": "Primary DNS",
+  "secret": false
+ },
+ "waD2": {
+  "type": "ip",
+  "obfuscated": true,
+  "description": "Secondary DNS",
+  "secret": false
+ },
+ "waDN": {
+  "type": "str",
+  "obfuscated": true,
+  "description": "Domain name",
+  "secret": false
+ },
+ "waDS": {
+  "type": "uint",
+  "obfuscated": true,
+  "description": "WAN DHCP client",
+  "secret": false
+ },
+ "waIP": {
+  "type": "ip",
+  "obfuscated": true,
+  "description": "Base station IP address",
+  "secret": false
+ },
+ "waIn": {
+  "type": "hex",
+  "obfuscated": false,
+  "description": "WAN interface (Ethernet/modem)",
+  "secret": false
+ },
+ "waMA": {
+  "type": "mac",
+  "obfuscated": false,
+  "description": "WAN (Ethernet) MAC address",
+  "secret": false
+ },
+ "waRA": {
+  "type": "ip",
+  "obfuscated": true,
+  "description": "Router",
+  "secret": false
+ },
+ "waSM": {
+  "type": "ip",
+  "obfuscated": true,
+  "description": "Subnet mask",
+  "secret": false
+ }
+}

@@ -5,9 +5,12 @@
   "1.3.6.1.4.1.762.2.1.2.0",
   "1.3.6.1.4.1.762.2.1.3.0"
  ],
+ "commit_value": 17336,
  "block_bytes": 17408,
  "significant_bytes": 17336,
  "checksum_offset": 17334,
+ "checksum": "16-bit little-endian byte sum of bytes 0..17333 at 17334; a second sum of bytes 0..17335 at 17336; zeros after",
+ "communities": "blanked in the read-back copy; refill before writing: read/write = password at 0x96, read 0x76 and trap 0x56 and remaining 0xB7 = 'public', remaining count 6 at 0xB6",
  "client_count_oid": "1.3.6.1.4.1.762.2.5.1.0",
  "client_mac_oid": "1.3.6.1.4.1.762.2.5.2.1.11.<n>",
  "grid": "a field of R rows x C columns at offset O covers bytes O + r*16 + c",
@@ -19,7 +22,8 @@
    "cols": 64,
    "kind": "str",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "contact",
@@ -28,7 +32,8 @@
    "cols": 64,
    "kind": "str",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "location",
@@ -37,7 +42,8 @@
    "cols": 64,
    "kind": "str",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "networkName",
@@ -46,7 +52,8 @@
    "cols": 2,
    "kind": "str",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "channel",
@@ -55,7 +62,8 @@
    "cols": 1,
    "kind": "uint",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "closedNetwork",
@@ -64,7 +72,8 @@
    "cols": 1,
    "kind": "flag",
    "mask": 64,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "encryption",
@@ -73,7 +82,8 @@
    "cols": 1,
    "kind": "flag",
    "mask": 8,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "denyUnencrypted",
@@ -82,7 +92,8 @@
    "cols": 1,
    "kind": "flag",
    "mask": 128,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "rtsCts",
@@ -91,7 +102,8 @@
    "cols": 1,
    "kind": "flag",
    "mask": 32,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "rtsThreshold",
@@ -100,7 +112,8 @@
    "cols": 2,
    "kind": "le",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "distanceRate",
@@ -109,7 +122,8 @@
    "cols": 1,
    "kind": "byte",
    "mask": 15,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "configuredIP",
@@ -118,7 +132,8 @@
    "cols": 4,
    "kind": "ip",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "configuredRouter",
@@ -127,7 +142,8 @@
    "cols": 4,
    "kind": "ip",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "configuredMask",
@@ -136,7 +152,8 @@
    "cols": 4,
    "kind": "ip",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "dhcpClient",
@@ -145,7 +162,8 @@
    "cols": 1,
    "kind": "flag",
    "mask": 32,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "dhcpOnEthernet",
@@ -154,7 +172,8 @@
    "cols": 1,
    "kind": "flag",
    "mask": 64,
-   "secret": false
+   "secret": false,
+   "write_tested": false
   },
   {
    "name": "bridging",
@@ -163,7 +182,8 @@
    "cols": 1,
    "kind": "flag",
    "mask": 1,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "accessControl",
@@ -172,7 +192,8 @@
    "cols": 1,
    "kind": "flag",
    "mask": 128,
-   "secret": false
+   "secret": false,
+   "write_tested": false
   },
   {
    "name": "dhcpServer",
@@ -181,7 +202,8 @@
    "cols": 1,
    "kind": "flag",
    "mask": 128,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "nat",
@@ -190,7 +212,8 @@
    "cols": 1,
    "kind": "flag",
    "mask": 2,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "portMapping",
@@ -199,7 +222,8 @@
    "cols": 1,
    "kind": "flag",
    "mask": 4,
-   "secret": false
+   "secret": false,
+   "write_tested": false
   },
   {
    "name": "wanInterface",
@@ -208,7 +232,8 @@
    "cols": 1,
    "kind": "uint",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": false
   },
   {
    "name": "syslogHost",
@@ -217,7 +242,8 @@
    "cols": 4,
    "kind": "ip",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "trapHost",
@@ -226,7 +252,8 @@
    "cols": 4,
    "kind": "ip",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "dhcpRangeStart",
@@ -235,7 +262,8 @@
    "cols": 4,
    "kind": "ip",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "dhcpRangeEnd",
@@ -244,7 +272,8 @@
    "cols": 4,
    "kind": "ip",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "domainName",
@@ -253,7 +282,8 @@
    "cols": 32,
    "kind": "str",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "portMapCount",
@@ -262,7 +292,8 @@
    "cols": 2,
    "kind": "le",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": false
   },
   {
    "name": "accessControlCount",
@@ -271,7 +302,8 @@
    "cols": 2,
    "kind": "uint",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": false
   },
   {
    "name": "microwaveRobustness",
@@ -280,7 +312,8 @@
    "cols": 1,
    "kind": "flag",
    "mask": 32,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "wepKeySelector",
@@ -289,7 +322,8 @@
    "cols": 1,
    "kind": "byte",
    "mask": 240,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "syslogFacility",
@@ -298,7 +332,8 @@
    "cols": 1,
    "kind": "uint",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "watchdogReboot",
@@ -307,7 +342,8 @@
    "cols": 1,
    "kind": "flag",
    "mask": 1,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "defaultTTL",
@@ -316,7 +352,8 @@
    "cols": 2,
    "kind": "le",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "dhcpLeaseTime",
@@ -325,7 +362,8 @@
    "cols": 4,
    "kind": "uint",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "primaryDNS",
@@ -337,7 +375,8 @@
    "cols": 2,
    "kind": "ip2",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "secondaryDNS",
@@ -349,7 +388,8 @@
    "cols": 2,
    "kind": "ip2",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "dhcpClientId",
@@ -358,7 +398,8 @@
    "cols": 32,
    "kind": "str",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "modemTimeout",
@@ -367,7 +408,8 @@
    "cols": 1,
    "kind": "uint",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": true
   },
   {
    "name": "storedChecksum",
@@ -376,7 +418,8 @@
    "cols": 2,
    "kind": "le",
    "mask": null,
-   "secret": false
+   "secret": false,
+   "write_tested": false
   },
   {
    "name": "readWriteCommunity",
@@ -385,7 +428,8 @@
    "cols": 16,
    "kind": "str",
    "mask": null,
-   "secret": true
+   "secret": true,
+   "write_tested": false
   },
   {
    "name": "readCommunity",
@@ -394,7 +438,8 @@
    "cols": 16,
    "kind": "str",
    "mask": null,
-   "secret": true
+   "secret": true,
+   "write_tested": false
   },
   {
    "name": "trapCommunity",
@@ -403,7 +448,8 @@
    "cols": 16,
    "kind": "str",
    "mask": null,
-   "secret": true
+   "secret": true,
+   "write_tested": false
   },
   {
    "name": "encryptionKey1",
@@ -412,7 +458,8 @@
    "cols": 13,
    "kind": "hex",
    "mask": null,
-   "secret": true
+   "secret": true,
+   "write_tested": false
   },
   {
    "name": "pppoeClientId",
@@ -421,7 +468,8 @@
    "cols": 128,
    "kind": "str",
    "mask": null,
-   "secret": true
+   "secret": true,
+   "write_tested": false
   }
  ]
 }
